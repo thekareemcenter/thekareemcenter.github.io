@@ -1,0 +1,120 @@
+{
+ "items": [
+  {
+   "id": "foster-care",
+   "title": "Children in Foster Care",
+   "status": "Launching",
+   "image": "",
+   "summary": "Kinship, mentorship and scholarship for children of Muslim faith in New Jersey foster care.",
+   "hadith_ar": "كَافِلُ الْيَتِيمِ لَهُ أَوْ لِغَيْرِهِ، أَنَا وَهُوَ كَهَاتَيْنِ فِي الْجَنَّةِ",
+   "hadith_en": "“The one who cares for an orphan, whether the orphan is related to him or not, he and I will be in Paradise like these two.”",
+   "hadith_src": "Sahih Muslim 2983 · narrated by Abu Hurairah, may Allah be pleased with him",
+   "sections": [
+    {
+     "title": "Kinship: a community around every child",
+     "text": "A network of Muslim foster, adoptive and kinship families\nTraining for DCP&P caseworkers on worship, halal food and prayer\nEid gifts delivered to children in care\nWorship support during Ramadan, always voluntary"
+    },
+    {
+     "title": "Mentorship: meeting each child where they are",
+     "text": "Tutoring, test prep and essay help\nHelp finding and using state resources\n1:1 mentors, both adults and peers"
+    },
+    {
+     "title": "Scholarship: bridging the gaps after foster care",
+     "text": "Mapping the gaps young adults face\nGap awards on top of state aid\nSupport through the move into adulthood"
+    },
+    {
+     "title": "Our safeguards",
+     "text": "No photos of children in our materials\nWe never receive a child’s name or address\nDCF licenses homes and caseworkers decide placements, so we never promise a placement"
+    }
+   ],
+   "nav": "Foster Care",
+   "forms": [
+    {
+     "title": "Volunteer or join the family network",
+     "blurb": "Mentor a child, volunteer in February, or ask about fostering.",
+     "url": ""
+    },
+    {
+     "title": "Host a collection or partner with us",
+     "blurb": "Host an Eid gift collection at your mosque or workplace, or partner as a caseworker, social worker or scholar.",
+     "url": ""
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "long-term-care",
+   "title": "Elders in Long-Term Care",
+   "status": "Launching",
+   "image": "",
+   "summary": "Honoring Muslim elders in New Jersey long-term care with compassion, dignity and faith.",
+   "hadith_ar": "إِنَّ اللهَ عَزَّ وَجَلَّ يَقُولُ يَوْمَ الْقِيَامَةِ: يَا ابْنَ آدَمَ مَرِضْتُ فَلَمْ تَعُدْنِي … أَمَا عَلِمْتَ أَنَّكَ لَوْ عُدْتَهُ لَوَجَدْتَنِي عِنْدَهُ",
+   "hadith_en": "The Messenger of Allah ﷺ said: “Allah, Mighty and Majestic, will say on the Day of Resurrection: ‘O son of Adam, I was ill and you did not visit Me.’ He will say: ‘My Lord, how could I visit You, when You are the Lord of the worlds?’ He will say: ‘Did you not know that My servant so-and-so was ill and you did not visit him? Did you not know that had you visited him, you would have found Me with him?’”",
+   "hadith_src": "Sahih Muslim 2569 · narrated by Abu Hurairah, may Allah be pleased with him",
+   "sections": [
+    {
+     "title": "Routine visits",
+     "text": "Same-gender pairs of trained volunteers, about an hour, every other week or once a month\nConversation, reading, Quran recitation and dua when wanted\nHelp with calls to family, and an imam’s visit as needed"
+    },
+    {
+     "title": "Ramadan and Eid",
+     "text": "Weekly iftar meals delivered before sunset, with dates and water\nA shared iftar in the community room when the facility allows\nAn Eid gift for every resident who opts in\nAll meals are halal and approved by the facility dietitian"
+    },
+    {
+     "title": "Always your choice",
+     "text": "Taking part is voluntary and never affects care\nVolunteers are companions and do not give medical or personal care\nVolunteers follow each facility’s visitor policies"
+    },
+    {
+     "title": "For facilities",
+     "text": "Trained volunteers, gifts and meals at no cost to the facility\nGuidance for staff on halal food, prayer and Ramadan\nWe ask for a named liaison, dietitian approval for outside food, and help sharing our invitation"
+    }
+   ],
+   "nav": "Elders",
+   "forms": [
+    {
+     "title": "Residents and families: sign up",
+     "blurb": "Sign up for visits, Ramadan meals and Eid gifts. It is voluntary and never affects care. Staff or family may help fill it in.",
+     "url": ""
+    },
+    {
+     "title": "Volunteer to visit",
+     "blurb": "Screening and training are included.",
+     "url": ""
+    },
+    {
+     "title": "Facilities: partner with us",
+     "blurb": "Introduce us to a facility or become a partner facility.",
+     "url": ""
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need experience to volunteer?",
+     "a": "No. Screening and training are included, and no one visits until training is complete."
+    },
+    {
+     "q": "What does a visit look like?",
+     "a": "Same-gender pairs visit for about an hour on a regular schedule, with conversation, reading, Quran recitation and dua when the resident wants them."
+    },
+    {
+     "q": "Do volunteers give medical care?",
+     "a": "No. Volunteers are companions. They do not give medical or personal care, and they follow each facility’s rules."
+    }
+   ]
+  },
+  {
+   "id": "juvenile-detention",
+   "title": "Youth in Juvenile Detention",
+   "status": "Coming Soon",
+   "image": "",
+   "summary": "This initiative is being developed. It is not yet active and is not accepting sign-ups.",
+   "hadith_ar": "",
+   "hadith_en": "",
+   "hadith_src": "",
+   "sections": [],
+   "nav": "Youth",
+   "forms": [],
+   "faq": []
+  }
+ ]
+}
