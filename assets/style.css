@@ -39,3 +39,6 @@ nav a,.brand{color:var(--ink)}.top a,.btn{color:#fff}.btn.alt{color:var(--g)}
 header{background:#1f4d3a;border-bottom:3px solid var(--gold)}
 .brand,nav a{color:#fff}nav a:hover,nav a[aria-current]{border-color:var(--gold)}
 footer{background:#1f4d3a;color:#fff;border-top:3px solid var(--gold);padding:28px 0}
+.pt3{border-left:4px solid var(--gold);padding-left:16px;margin:22px 0}.pt3 h3{margin:0}.form{padding:8px 0 16px}
+.pt3 h3,.form h3{color:#1f4d3a}
+h2,h3{color:#1f4d3a}
