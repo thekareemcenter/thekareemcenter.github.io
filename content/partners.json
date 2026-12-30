@@ -1,0 +1,82 @@
+{
+ "groups": [
+  {
+   "title": "Our Experts and Scholars",
+   "intro": "Experts and scholars who guide our work will appear here.",
+   "members": [
+    {
+     "name": "Name goes here",
+     "role": "Title",
+     "bio": "Short description goes here.",
+     "photo": ""
+    },
+    {
+     "name": "Name goes here",
+     "role": "Title",
+     "bio": "Short description goes here.",
+     "photo": ""
+    },
+    {
+     "name": "Name goes here",
+     "role": "Title",
+     "bio": "Short description goes here.",
+     "photo": ""
+    },
+    {
+     "name": "Name goes here",
+     "role": "Title",
+     "bio": "Short description goes here.",
+     "photo": ""
+    },
+    {
+     "name": "Name goes here",
+     "role": "Title",
+     "bio": "Short description goes here.",
+     "photo": ""
+    },
+    {
+     "name": "Name goes here",
+     "role": "Title",
+     "bio": "Short description goes here.",
+     "photo": ""
+    },
+    {
+     "name": "Name goes here",
+     "role": "Title",
+     "bio": "Short description goes here.",
+     "photo": ""
+    },
+    {
+     "name": "Name goes here",
+     "role": "Title",
+     "bio": "Short description goes here.",
+     "photo": ""
+    }
+   ]
+  },
+  {
+   "title": "Our Partners",
+   "intro": "Congregations, facilities and student groups we serve alongside.",
+   "members": [
+    {
+     "name": "Partner name",
+     "role": "Organization",
+     "bio": "Short description goes here.",
+     "photo": ""
+    },
+    {
+     "name": "Partner name",
+     "role": "Organization",
+     "bio": "Short description goes here.",
+     "photo": ""
+    },
+    {
+     "name": "Partner name",
+     "role": "Organization",
+     "bio": "Short description goes here.",
+     "photo": ""
+    }
+   ]
+  }
+ ]
+}
