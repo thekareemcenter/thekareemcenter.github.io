@@ -1,0 +1,99 @@
+media:
+  input: media
+  output: /media
+content:
+  - name: site
+    label: Site Info
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - {name: name, label: Organization name, type: string}
+      - {name: logo, label: Logo, type: image}
+      - {name: donate_text, label: How to donate (text on the Donate page), type: text}
+      - {name: donate_url, label: Donation link (optional), type: string}
+      - {name: welcome, label: Welcome sentence on home page, type: text}
+      - {name: phone, label: Phone, type: string}
+      - {name: email, label: Email, type: string}
+      - {name: address, label: Address (optional), type: string}
+      - {name: mission, label: Mission (board approval needed to change), type: text}
+      - {name: vision, label: Vision (board approval needed to change), type: text}
+  - name: initiatives
+    label: Our Work
+    type: file
+    path: content/initiatives.json
+    format: json
+    fields:
+      - name: items
+        label: Initiatives (drag to reorder)
+        type: object
+        list: true
+        fields:
+          - {name: id, label: Short ID (no spaces, used in links), type: string}
+          - {name: title, label: Title, type: string}
+          - {name: nav, label: Short menu name, type: string}
+          - {name: status, label: Status, type: select, options: {values: [Active, Launching, Coming Soon]}}
+          - {name: summary, label: Short description, type: text}
+          - {name: image, label: Photo (no photos of children), type: image}
+          - {name: hadith_ar, label: Quote in Arabic, type: text}
+          - {name: hadith_en, label: Quote in English, type: text}
+          - {name: hadith_src, label: Quote source, type: string}
+          - name: sections
+            label: Detail sections
+            type: object
+            list: true
+            fields:
+              - {name: title, label: Section title, type: string}
+              - {name: text, label: Extra detail, one point per line (optional, leave empty to show heading only), type: text}
+          - name: forms
+            label: Google Forms for this initiative (leave empty for none)
+            type: object
+            list: true
+            fields:
+              - {name: title, label: Title, type: string}
+              - {name: blurb, label: Description, type: text}
+              - {name: url, label: Google Form link (Send > Link), type: string}
+  - name: people
+    label: Our People
+    type: file
+    path: content/people.json
+    format: json
+    fields:
+      - name: groups
+        label: Groups (Board, Team)
+        type: object
+        list: true
+        fields:
+          - {name: title, label: Group title, type: string}
+          - {name: intro, label: Intro sentence, type: text}
+          - name: members
+            label: People or organizations
+            type: object
+            list: true
+            fields:
+              - {name: name, label: Name, type: string}
+              - {name: role, label: Role or organization, type: string}
+              - {name: bio, label: Description, type: text}
+              - {name: photo, label: Photo, type: image}
+  - name: partners
+    label: Our Partners
+    type: file
+    path: content/partners.json
+    format: json
+    fields:
+      - name: groups
+        label: Groups (Experts and Scholars, Partners)
+        type: object
+        list: true
+        fields:
+          - {name: title, label: Group title, type: string}
+          - {name: intro, label: Intro sentence, type: text}
+          - name: members
+            label: People or organizations
+            type: object
+            list: true
+            fields:
+              - {name: name, label: Name, type: string}
+              - {name: role, label: Role or organization, type: string}
+              - {name: bio, label: Description, type: text}
+              - {name: photo, label: Photo, type: image}
