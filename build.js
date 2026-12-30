@@ -1,12 +1,12 @@
 const fs=require('fs'),p=require('path');
 const R=f=>JSON.parse(fs.readFileSync(p.join('content',f),'utf8'));
 const e=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const S=R('site.json'),I=R('initiatives.json').items,P=R('people.json').groups,PA=R('partners.json').groups;
+const S=R('site.json'),I=R('initiatives.json').items,P=R('people.json').groups;
 const ul=t=>`<ul>${String(t||'').split('\n').filter(Boolean).map(l=>`<li>${e(l)}</li>`).join('')}</ul>`;
 const img=(s,a,c='')=>s?`<img class="${c}" src="${e(s)}" alt="${e(a)}" loading="lazy">`:`<div class="ph ${c}" role="img" aria-label="Photo placeholder">Photo</div>`;
 const logo=S.logo?`<img class="logo" src="${e(S.logo)}" alt="${e(S.name)}">`:`<div class="logo ph" role="img" aria-label="Logo placeholder">LOGO</div>`;
 const tel=e(S.phone.replace(/[^+\d]/g,''));
-const nav=[['Home','index.html'],...I.map(i=>[i.nav||i.title,i.id+'.html']),['Our People','people.html'],['Our Partners','partners.html'],['Donate','donate.html'],['Contact','contact.html']];
+const nav=[['Home','index.html'],...I.map(i=>[i.nav||i.title,i.id+'.html']),['Our People','people.html'],['Donate','donate.html'],['Contact','contact.html']];
 const badge=s=>`<span class="badge ${s==='Coming Soon'?'soon':''}">${e(s)}</span>`;
 const person=m=>`<article class="card person">${img(m.photo,m.name,'avatar')}<h3>${e(m.name)}</h3><p class="role">${e(m.role)}</p><p>${e(m.bio)}</p></article>`;
 const page=(file,title,body)=>`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${e(title)} · ${e(S.name)}</title><meta name="description" content="${e(S.welcome)}"><link rel="stylesheet" href="assets/style.css"></head><body><a class="skip" href="#main">Skip to content</a>
@@ -26,7 +26,6 @@ ${forms.length?`<h2 class="sec">Get involved</h2>${forms.map(f=>`<div class="for
 </div>`);}
 const grp=G=>G.map(g=>`<section><h2 class="sec">${e(g.title)}</h2><p>${e(g.intro)}</p><div class="grid">${(g.members||[]).map(person).join('')}</div></section>`).join('');
 out['people.html']=page('people.html','Our People',`<div class="wrap"><h1>Our People</h1>${grp(P)}</div>`);
-out['partners.html']=page('partners.html','Our Partners',`<div class="wrap"><h1>Our Partners</h1>${grp(PA)}</div>`);
 out['contact.html']=page('contact.html','Contact',`<div class="wrap narrow"><h1>Contact</h1><p class="lead">We would love to hear from you.</p><p><a class="btn" href="tel:${tel}">Call ${e(S.phone)}</a> <a class="btn alt" href="mailto:${e(S.email)}">Email us</a></p>${S.address?`<p>${e(S.address)}</p>`:''}</div>`);
 out['donate.html']=page('donate.html','Donate',`<div class="wrap narrow"><h1>How to Donate</h1><p class="lead">${e(S.donate_text)}</p>${S.donate_url?`<p><a class="btn" href="${e(S.donate_url)}" target="_blank" rel="noopener">Donate</a></p>`:''}</div>`);
 fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist');
