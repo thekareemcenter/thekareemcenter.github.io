@@ -2,7 +2,7 @@
  "groups": [
   {
    "title": "Our Board",
-   "intro": "Board members will appear here.",
+   "intro": "Our board members.",
    "members": [
     {
      "name": "Board member name",
@@ -32,7 +32,7 @@
   },
   {
    "title": "Our Team",
-   "intro": "Team members will appear here.",
+   "intro": "Our team members.",
    "members": [
     {
      "name": "Team member name",
@@ -49,6 +49,60 @@
     {
      "name": "Team member name",
      "role": "Role",
+     "bio": "Short description goes here.",
+     "photo": ""
+    }
+   ]
+  },
+  {
+   "title": "Our Experts and Scholars",
+   "intro": "The experts and scholars who guide our work.",
+   "members": [
+    {
+     "name": "Name goes here",
+     "role": "Title",
+     "bio": "Short description goes here.",
+     "photo": ""
+    },
+    {
+     "name": "Name goes here",
+     "role": "Title",
+     "bio": "Short description goes here.",
+     "photo": ""
+    },
+    {
+     "name": "Name goes here",
+     "role": "Title",
+     "bio": "Short description goes here.",
+     "photo": ""
+    },
+    {
+     "name": "Name goes here",
+     "role": "Title",
+     "bio": "Short description goes here.",
+     "photo": ""
+    },
+    {
+     "name": "Name goes here",
+     "role": "Title",
+     "bio": "Short description goes here.",
+     "photo": ""
+    },
+    {
+     "name": "Name goes here",
+     "role": "Title",
+     "bio": "Short description goes here.",
+     "photo": ""
+    },
+    {
+     "name": "Name goes here",
+     "role": "Title",
+     "bio": "Short description goes here.",
+     "photo": ""
+    },
+    {
+     "name": "Name goes here",
+     "role": "Title",
      "bio": "Short description goes here.",
      "photo": ""
     }
