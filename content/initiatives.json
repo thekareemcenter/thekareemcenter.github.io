@@ -9,7 +9,7 @@
    "hadith_ar": "كَافِلُ الْيَتِيمِ لَهُ أَوْ لِغَيْرِهِ، أَنَا وَهُوَ كَهَاتَيْنِ فِي الْجَنَّةِ",
    "hadith_en": "“The one who cares for an orphan, whether the orphan is related to him or not, he and I will be in Paradise like these two.”",
    "hadith_src": "Sahih Muslim 2983 · narrated by Abu Hurairah, may Allah be pleased with him",
-
+   "sections": [
     {
      "title": "Kinship: a community around every child",
      "text": ""
@@ -26,6 +26,7 @@
      "title": "",
      "text": ""
     }
+   ],
 
    "nav": "Foster Care",
    "forms": [
